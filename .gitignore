@@ -206,9 +206,9 @@ ENV/
 env.bak/
 venv.bak/
 
-# Env files (secrets / local overrides). Subproject .gitignore files whitelist any committed defaults.
+# Env files (secrets / local overrides). Only the safe example file is committed.
 .env*
-!/.env
+!/.env.example
 
 # VS Code
 /.vscode/**/*
